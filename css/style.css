@@ -11,13 +11,14 @@
 
     padding: 12px 50px;
 
-    background-color: #f5f5e9;
+    background-color: #e6e6d2;
 }
 
 .logo img {
-    height: 55px;
-    width: auto;
-    display: block;
+    width: 60px;          /* Must match height */
+    height: 60px;         /* Must match width */
+    border-radius: 50%;   /* Rounds the square into a circle */
+    object-fit: cover;    /* Prevents the logo from stretching or squishing */
 }
 
 .navbar ul {
@@ -37,3 +38,32 @@
 .navbar ul li a:hover {
     color: #8a9b68;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F0E6;
+    color: #465B40;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 80px;
+    gap: 50px;
+    background-color: #F5F0E6;  
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #465B40;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #817565;
+}
+
