@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 50px;
+
+    background-color: #f5f5e9;
+}
+
+.logo img {
+    height: 55px;
+    width: auto;
+    display: block;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #405b43;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: Arial, sans-serif;
+}
+
+.navbar ul li a:hover {
+    color: #8a9b68;
+}
