@@ -4,66 +4,610 @@
     box-sizing: border-box;
 }
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* --- Navbar --- */
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    padding: 12px 50px;
-
-    background-color: #e6e6d2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 60px;
+  background-color: #ffffff;
 }
 
-.logo img {
-    width: 60px;          /* Must match height */
-    height: 60px;         /* Must match width */
-    border-radius: 50%;   /* Rounds the square into a circle */
-    object-fit: cover;    /* Prevents the logo from stretching or squishing */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #2f4335;
+  text-decoration: none;
 }
 
-.navbar ul {
-    display: flex;
-    list-style: none;
-    gap: 35px;
+.nav-logo img {
+  height: 44px;
+  width: auto;
 }
 
-.navbar ul li a {
-    text-decoration: none;
-    color: #405b43;
-    font-size: 16px;
-    font-weight: 500;
-    font-family: Arial, sans-serif;
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
 }
 
-.navbar ul li a:hover {
-    color: #8a9b68;
+.nav-links a {
+  text-decoration: none;
+  color: #2f4335;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #F5F0E6;
-    color: #465B40;
+.nav-links a:hover {
+  color: #1b6588;
 }
 
-.hero{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 70px 80px;
-    gap: 50px;
-    background-color: #F5F0E6;  
+/* --- Hero Section --- */
+.hero {
+  position: relative;
+  height: calc(100vh - 76px);
+  min-height: 580px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-image: 
+    linear-gradient(90deg, rgba(18, 32, 38, 0.72) 0%, rgba(18, 32, 38, 0.35) 55%, rgba(18, 32, 38, 0.1) 100%),
+    url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1800&q=80');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.hero-content-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.hero-content {
+  max-width: 620px;
+  color: #ffffff;
+}
+
+/* Entrance Transitions */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .hero-content h1 {
-    font-size: 48px;
-    margin-bottom: 20px;
-    color: #465B40;
+  font-size: 3.6rem;
+  font-weight: 500;
+  line-height: 1.12;
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fadeSlideUp 0.8s ease forwards;
 }
 
 .hero-content p {
-    font-size: 18px;
-    line-height: 1.7;
-    margin-bottom: 30px;
-    color: #817565;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #e8eef0;
+  margin-bottom: 34px;
+  opacity: 0;
+  animation: fadeSlideUp 0.8s ease 0.2s forwards;
 }
 
+/* Pill Buttons */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeSlideUp 0.8s ease 0.4s forwards;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 8px 8px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-primary {
+  background-color: #ffffff;
+  color: #165b78;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background-color: #f3f7f9;
+}
+
+.btn-primary .icon-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #165b78;
+  color: #ffffff;
+  font-size: 0.8rem;
+  transition: transform 0.25s ease;
+}
+
+.btn-primary:hover .icon-circle {
+  transform: translate(2px, -2px);
+}
+
+.btn-secondary {
+  background-color: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  padding: 13px 24px;
+}
+
+.btn-secondary i {
+  font-size: 0.75rem;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  background-color: rgba(255, 255, 255, 0.26);
+}
+
+/* --- Bottom Continuous Scrolling Ticker ("Roll") --- */
+.ticker-bar {
+  width: 100%;
+  background-color: #d9e6eb;
+  color: #1e323b;
+  padding: 15px 0;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: scrollTicker 28s linear infinite;
+}
+
+.ticker-bar:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+.ticker-group {
+  display: flex;
+  align-items: center;
+}
+
+.ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  padding-right: 28px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ticker-item i {
+  color: #165b78;
+  font-size: 0.85rem;
+}
+
+@keyframes scrollTicker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px 24px;
+  }
+  .hero-content-wrapper {
+    padding: 0 24px;
+  }
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+}
+
+.dietician-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 60px;
+  gap: 65px;
+}
+
+.dietician-img {
+  flex-shrink: 0;
+}
+
+.dietician-img img {
+  width: 420px;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.dietician-info {
+  flex: 1;
+}
+
+/* Small uppercase green label */
+.section-tag {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #6b8e4e;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+/* Bold main heading */
+.dietician-info h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.75rem;
+  font-weight: 600;
+  color: #1e2420;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+/* Cursive green subheading */
+.script-subtitle {
+  font-family: 'Caveat', cursive, sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #6b8e4e;
+  margin-bottom: 20px;
+}
+
+/* Bio paragraph */
+.dietician-bio {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #4a524d;
+  margin-bottom: 36px;
+  max-width: 560px;
+}
+
+/* 4-Column Highlights Row with Vertical Dividers */
+.exp-grid-boxes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: start;
+}
+
+.exp-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 4px 14px;
+  border-right: 1px solid #e2e6e1;
+}
+
+.exp-item:first-child {
+  padding-left: 0;
+}
+
+.exp-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.exp-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  margin-bottom: 10px;
+  color: #1e2420;
+}
+
+.exp-top i {
+  font-size: 1.45rem;
+  color: #6b8e4e;
+}
+
+.exp-top strong {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.script-badge {
+  font-family: 'Caveat', cursive, sans-serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: #6b8e4e;
+  line-height: 1;
+}
+
+.exp-item p {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #4a524d;
+  margin: 0;
+}
+
+/* Responsive stacking for smaller screens */
+@media (max-width: 960px) {
+  .dietician-section {
+    flex-direction: column;
+    padding: 50px 24px;
+    gap: 40px;
+  }
+
+  .dietician-img img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+  }
+
+  .exp-grid-boxes {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 0;
+  }
+
+  .exp-item:nth-child(2) {
+    border-right: none;
+  }
+}
+
+.how-section {
+    padding: 80px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.how-section h2 {
+    font-size: 36px;
+    color: #465B40;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #817565;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.step-card {
+    background-color: #eae5d9;
+
+    padding: 35px;
+    border-radius: 15px;
+
+    flex: 1;
+}
+
+.step-card h3 {
+    font-size: 32px;
+    color: #9CAF88;
+    margin-bottom: 15px;
+}
+
+.step-card h4 {
+    font-size: 20px;
+    color: #465B40;
+    margin-bottom: 15px;
+}
+
+.step-card p {
+    font-size: 15px;
+    color: #817565;
+    line-height: 1.7;
+}
+
+.reviews{
+    flex:1;
+    align-items: center;
+    padding: 80px;
+}
+
+.reviews h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.site-footer {
+  background-color: #364147; /* Dark slate background */
+  color: #f4f6f7;
+  padding: 70px 80px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* --- Top Section --- */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.brand-tagline {
+  font-size: 1.65rem;
+  line-height: 1.35;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Pill Button with Circular Icon */
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background-color: #ffffff;
+  color: #1b6588;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 8px 8px 22px;
+  border-radius: 50px;
+  transition: transform 0.2s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+}
+
+.cta-btn .btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background-color: #146c94;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 0.85rem;
+}
+
+/* Divider Line */
+.footer-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin: 45px 0;
+}
+
+/* --- 3-Column Grid --- */
+.footer-columns {
+  display: grid;
+  /* Contact gets 1.2fr, Care gets 0.8fr, Hours table gets 1.8fr */
+  grid-template-columns: 1.4fr 1fr 1.2fr;
+  gap: 40px;
+}
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: #b0bcc2;
+  margin: 0 0 22px 0;
+  font-weight: 600;
+}
+
+/* Contact & Care Lists */
+.contact-list,
+.links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 0.95rem;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.4;
+}
+
+.contact-list i {
+  color: #b0bcc2;
+  margin-top: 3px;
+  width: 16px;
+}
+
+.contact-list a,
+.links-list a {
+  color: #f4f6f7;
+  text-decoration: none;
+}
+
+.contact-list a:hover,
+.links-list a:hover {
+  text-decoration: underline;
+}
+
+/* Hours Table */
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  text-align: left;
+}
+
+.hours-table th,
+.hours-table td {
+  padding-bottom: 14px;
+  padding-right: 24px;
+}
+
+.hours-table th {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.hours-table td {
+  color: #e2e7ea;
+}
+
+/* Responsive stacking on tablets/mobile */
+@media (max-width: 960px) {
+  .site-footer {
+    padding: 50px 30px;
+  }
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
