@@ -611,3 +611,75 @@
     gap: 40px;
   }
 }
+
+.sessions{
+    padding: 80px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.sessions p{
+  margin-top: 30px;
+}
+
+.sessions-grids {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.dietplans-hero-section {
+  /* Top 65% is light blue, bottom 35% is white */
+  background: linear-gradient(to bottom, #bed2ff 65%, #ffffff 65%);
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* 2. Two-column Text Layout */
+.text-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.heading {
+  flex: 1;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.description {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* 3. Image Styling */
+.image-wrapper img {
+  width: 100%;
+  height: 450px; /* Adjust as needed */
+  object-fit: cover; /* Prevents the image from stretching */
+  border-radius: 24px;
+  display: block;
+}
+
+.diet-step-containers{
+  display:flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.diet-steps{
+  background-color: #1b6588;
+  justify-content: center;
+}
+
