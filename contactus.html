@@ -16,11 +16,156 @@
             <li><a href="homepage.html">Home</a></li>
             <li><a href="dietplans.html">Diet</a></li>
             <li><a href="yoga.html">Yoga</a></li>
-            <li><a href="contactus.html">Contact Us</a></li>
+            <li><a href="contactus.html" class="btn-primary">
+            <span>Book an appointment</span>
+            <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a></li>
         </ul>
   </header>
 
-  <h1>contact us for further info.</h1>
+  <section class="contactus-hero">
+    <h1>
+      Book Your Appointment
+    </h1>
+  </section>
+
+  <section class="appointment-section">
+    <form class="appointment-form" action="#" method="post">
+      <p class="form-subtitle">Tell us when and how suits you best.</p>
+
+      <!-- Patient Status -->
+      <div class="form-group">
+        <label class="group-label">Are you new to Swasthya Diet Clinic?</label>
+        <div class="radio-row two-col">
+          <label class="radio-card">
+            <input type="radio" name="patient_type" value="new" checked>
+            <span>New patient</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="patient_type" value="existing">
+            <span>Existing patient</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Visit Type & Preferred Day -->
+      <div class="two-col">
+        <div class="form-group">
+          <label class="group-label" for="visit-type">Visit type</label>
+          <select id="visit-type" name="visit_type" class="form-control">
+            <option value="in-person">In-person visit</option>
+            <option value="phone">Phone call</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="group-label" for="preferred-day">Preferred day</label>
+          <select id="preferred-day" name="preferred_day" class="form-control">
+            <option value="any-weekday">Any weekday</option>
+            <option value="monday">Monday</option>
+            <option value="tuesday">Tuesday</option>
+            <option value="wednesday">Wednesday</option>
+            <option value="thursday">Thursday</option>
+            <option value="friday">Friday</option>
+            <option value="saturday">Saturday</option>
+            <option value="saturday">Sunday</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Time of Day -->
+      <div class="form-group">
+        <label class="group-label">Time of day</label>
+        <div class="radio-row three-col">
+          <label class="radio-card">
+            <input type="radio" name="time_of_day" value="morning">
+            <span>Morning</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="time_of_day" value="afternoon">
+            <span>Afternoon</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="time_of_day" value="evening">
+            <span>Evening</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Full Name & Phone -->
+      <div class="two-col">
+        <div class="form-group">
+          <label class="group-label" for="full-name">Full name</label>
+          <input type="text" id="full-name" name="full_name" class="form-control" placeholder="First and last name" required>
+        </div>
+
+        <div class="form-group">
+          <label class="group-label" for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 00000 00000" required>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label class="group-label" for="email">Email</label>
+        <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+      </div>
+
+      <!-- Checkbox -->
+      <label class="checkbox-row">
+        <input type="checkbox" name="text_updates" checked>
+        <span>Text me about this appointment</span>
+      </label>
+
+      <!-- Submit Button -->
+      <button type="submit" class="submit-btn">
+        <span>Request appointment</span>
+        <span class="submit-icon">↗</span>
+      </button>
+    </form>
+  </section>
+
+  <section class="location-section">
+    <!-- Floating Info Card -->
+    <div class="location-card">
+      <div class="location-header">
+        <h2>Visit Swasthya Diet Clinic</h2>
+        <p>Stop by for an in-person consultation or reach out for directions.</p>
+      </div>
+
+      <div class="location-details">
+        <div class="detail-item">
+          <span class="detail-label">Address</span>
+          <p>Gayatri's Diet Clinic, Ravet, Pimpri-Chinchwad, Pune</p>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label">Clinic Hours</span>
+          <p>Mon – Sat: 10:00 AM – 7:00 PM</p>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label">Phone & Email</span>
+          <p>+91 70387 80145<br>clinic@example.com</p>
+        </div>
+      </div>
+
+      <a href="https://maps.app.goo.gl/kHCgFepitxvmgEh67" target="_blank" class="directions-btn">
+        <span>Get directions</span>
+        <span class="directions-icon">↗</span>
+      </a>
+    </div>
+
+    <!-- Full-width Map -->
+    <div class="map-wrapper">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.2305063111526!2d73.74071697415557!3d18.65364946509756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c341ed49d149%3A0xb838c4c3882deed4!2sGayatri's%20Diet%20Clinic!5e0!3m2!1sen!2sin!4v1798032505014!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
 
   <footer class="site-footer">
     <div class="footer-container">
