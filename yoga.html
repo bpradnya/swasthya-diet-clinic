@@ -1,135 +1,294 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swasthya|Yoga</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swasthya Diet Clinic | Yoga Sessions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="navbar">
-        <a href="homepage.html" class="nav-logo">
-        <img src="images/logo.png" alt="Gayatri's Diet Clinic">
-        </a>
-        <ul class="nav-links">
-            <li><a href="homepage.html">Home</a></li>
-            <li><a href="dietplans.html">Diet</a></li>
-            <li><a href="yoga.html">Yoga</a></li>
-            <li><a href="contactus.html" class="btn-primary">
+
+  <!-- Unified Sticky Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="homepage.html" class="nav-logo">
+        <img src="images/logo.png" alt="Gayatri's Diet Clinic Logo">
+        <div class="nav-logo-text">
+          <strong>Swasthya</strong>
+          <span>Diet Clinic</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="dietplans.html">Diet</a></li>
+        <li><a href="yoga.html" class="active" aria-current="page">Yoga</a></li>
+        <li>
+          <a href="contactus.html" class="btn-pill nav-cta">
             <span>Book an appointment</span>
             <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a></li>
-        </ul>
+          </a>
+        </li>
+      </ul>
+    </div>
   </header>
 
-  <section class="yoga-hero-section">
-    <h1>
-      Yoga Sessions<br>Timings and Slots
-    </h1>
-  </section>
+  <main>
+    <!-- Hero Section -->
+    <section class="page-hero yoga-hero-section">
+      <div class="container">
+        <div class="page-hero-inner">
+          <span class="hero-eyebrow hero-animate">
+            <i class="fa-solid fa-spa"></i> Holistic Movement &amp; Breathwork
+          </span>
+          <h1 class="hero-animate hero-animate-delay-1">Yoga Sessions<br>Timings and Slots</h1>
+          <p class="hero-animate hero-animate-delay-2">
+            Thoughtfully guided yoga batches complementing your personalized nutrition plan for strength, flexibility, hormonal balance, and calm energy.
+          </p>
+          <div class="hero-actions hero-animate hero-animate-delay-3">
+            <a href="contactus.html" class="btn-primary">
+              <span>Reserve your slot</span>
+              <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <a href="#yoga-programs" class="btn-secondary">
+              <span>Explore sessions</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section class="yoga-intro-info">
-    <p>
-      Timings: <br> 9am to 10am<br> 6pm to 7pm<br> off on weekends  
-    </p>
-  </section>
-
-    <footer class="site-footer">
-    <div class="footer-container">
-            
-        <!-- Section 1: Brand, Tagline & Pill CTA Button -->
-        <div class="footer-top">
-        <div class="footer-brand">
-            <div class="brand-logo">
-            <span>Swasthya Health Fitness</span>
+    <!-- Timings & Slots Strip (Soft Ice-Blue Band) -->
+    <section class="yoga-intro-info">
+      <div class="container">
+        <div class="schedule-grid">
+          <div class="schedule-card reveal reveal-delay-1">
+            <div class="schedule-icon">
+              <i class="fa-solid fa-sun"></i>
             </div>
-            <p class="brand-tagline">
+            <div class="schedule-info">
+              <span class="schedule-label">Morning Batch</span>
+              <strong class="schedule-time">9:00 AM – 10:00 AM</strong>
+              <span class="schedule-note">Monday to Friday</span>
+            </div>
+          </div>
+
+          <div class="schedule-card reveal reveal-delay-2">
+            <div class="schedule-icon">
+              <i class="fa-solid fa-cloud-sun"></i>
+            </div>
+            <div class="schedule-info">
+              <span class="schedule-label">Evening Batch</span>
+              <strong class="schedule-time">6:00 PM – 7:00 PM</strong>
+              <span class="schedule-note">Monday to Friday</span>
+            </div>
+          </div>
+
+          <div class="schedule-card reveal reveal-delay-3">
+            <div class="schedule-icon">
+              <i class="fa-regular fa-calendar-check"></i>
+            </div>
+            <div class="schedule-info">
+              <span class="schedule-label">Rest Days</span>
+              <strong class="schedule-time">Off on Weekends</strong>
+              <span class="schedule-note">Saturday &amp; Sunday closed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Different Yoga Sessions (4 Equal Cards) — White Band -->
+    <section class="diff-yoga-types" id="yoga-programs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Batches</span>
+          <h2>Different Yoga Sessions</h2>
+          <p>Choose a guided practice designed for your current stage of wellness and fitness goals.</p>
+        </div>
+
+        <div class="yoga-types">
+          <article class="yoga reveal reveal-delay-1">
+            <div class="yoga-img-wrap">
+              <img src="images/yoga-hero-bg.jpg" alt="Weight Loss Yoga session">
+            </div>
+            <div class="yoga-card-body">
+              <span class="yoga-badge">Active Flow</span>
+              <h3>Weight Loss Yoga</h3>
+              <p>Dynamic sequences focused on stamina, metabolism, toning, and sustainable calorie burn.</p>
+              <a href="contactus.html" class="btn-outline">
+                <span>Book a slot</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="yoga reveal reveal-delay-2">
+            <div class="yoga-img-wrap">
+              <img src="images/yoga-hero-bg.jpg" alt="Prenatal Yoga session">
+            </div>
+            <div class="yoga-card-body">
+              <span class="yoga-badge">Gentle Support</span>
+              <h3>Prenatal Yoga</h3>
+              <p>Safe, soothing postures and breathing practices to support comfort and mobility during pregnancy.</p>
+              <a href="contactus.html" class="btn-outline">
+                <span>Book a slot</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="yoga reveal reveal-delay-3">
+            <div class="yoga-img-wrap">
+              <img src="images/yoga-hero-bg.jpg" alt="Postnatal Yoga session">
+            </div>
+            <div class="yoga-card-body">
+              <span class="yoga-badge">Recovery</span>
+              <h3>Postnatal Yoga</h3>
+              <p>Gradual core strengthening, posture relief, and restorative breathwork for new mothers.</p>
+              <a href="contactus.html" class="btn-outline">
+                <span>Book a slot</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="yoga reveal reveal-delay-4">
+            <div class="yoga-img-wrap">
+              <img src="images/yoga-hero-bg.jpg" alt="Yoga Therapy session">
+            </div>
+            <div class="yoga-card-body">
+              <span class="yoga-badge">Therapeutic</span>
+              <h3>Yoga Therapy</h3>
+              <p>Targeted restorative routines tailored for stiffness, stress management, and lifestyle conditions.</p>
+              <a href="contactus.html" class="btn-outline">
+                <span>Book a slot</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Band (Light Blue Tint) -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-band-box reveal">
+          <div class="cta-band-copy">
+            <h2>Ready to join a batch?</h2>
+            <p>Combine daily yoga sessions with a personalized diet plan for balanced, long-term results.</p>
+          </div>
+          <a href="contactus.html" class="btn-pill btn-teal">
+            <span>Book an appointment</span>
+            <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-logo">Swasthya Health Fitness</div>
+          <p class="brand-tagline">
             Personalized nutrition and wellness care.<br>
             Accepting new clients for in-person and online consultations.
-            </p>
+          </p>
         </div>
 
         <a href="contactus.html" class="cta-btn">
-            <span>Book an appointment</span>
-            <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          <span>Book an appointment</span>
+          <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
         </a>
-            </div>
+      </div>
 
-            <hr class="footer-divider">
+      <hr class="footer-divider">
 
-            <!-- Section 2: Contact, Care, and Hours Columns -->
-            <div class="footer-columns">
-            
-            <!-- Column 1: Contact -->
-            <div class="footer-col">
-                <h4>CONTACT</h4>
-                <ul class="contact-list">
-                <li>
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>412 Linden Avenue, New York, NY 10027</span>
-                </li>
-                <li>
-                    <i class="fa-solid fa-phone"></i>
-                    <a href="tel:5554128800">(555) 412-8800</a>
-                </li>
-                <li>
-                    <i class="fa-regular fa-envelope"></i>
-                    <a href="mailto:frontdesk@clinic.com">frontdesk@clinic.com</a>
-                </li>
-                <li>
-                    <i class="fa-brands fa-instagram"></i>
-                    <a href="https://instagram.com" target="_blank">@yourclinic_id</a>
-                </li>
-                </ul>
-            </div>
-
-            <!-- Column 2: Care -->
-            <div class="footer-col">
-                <h4>CARE</h4>
-                <ul class="links-list">
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Same-day visits</a></li>
-                <li><a href="#">Video visits</a></li>
-                <li><a href="#">Diet plans</a></li>
-                <li><a href="#">Consultations</a></li>
-                </ul>
-            </div>
-
-            <!-- Column 3: Hours -->
-            <!-- Column 3: Hours -->
-<div class="footer-col">
-  <h4>HOURS</h4>
-  <table class="hours-table">
-    <thead>
-      <tr>
-        <th>Day</th>
-        <th>Timings</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Mon, Wed, Fri</td>
-        <td>8 am–5 pm</td>
-      </tr>
-      <tr>
-        <td>Tue, Thu</td>
-        <td>8 am–7 pm</td>
-      </tr>
-      <tr>
-        <td>Saturday</td>
-        <td>9 am–1 pm</td>
-      </tr>
-      <tr>
-        <td>Video visits</td>
-        <td>7 am–9 pm daily</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-            </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Gayatri's Diet Clinic, Ravet, Pimpri-Chinchwad, Pune</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+917038780145">+91 70387 80145</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-envelope"></i>
+              <a href="mailto:clinic@example.com">clinic@example.com</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-instagram"></i>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@swasthyadietclinic</a>
+            </li>
+          </ul>
         </div>
-        </footer>
+
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul class="links-list">
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="dietplans.html">Diet Plans</a></li>
+            <li><a href="yoga.html">Yoga Sessions</a></li>
+            <li><a href="contactus.html">Book Consultation</a></li>
+            <li><a href="contactus.html#location">Visit Clinic</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <table class="hours-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Timings</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mon – Sat</td>
+                <td>10:00 am – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Yoga (Morning)</td>
+                <td>9:00 am – 10:00 am</td>
+              </tr>
+              <tr>
+                <td>Yoga (Evening)</td>
+                <td>6:00 pm – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Online Consults</td>
+                <td>By appointment</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Swasthya Diet Clinic — Dietician Gayatri. All rights reserved.</span>
+        <span>Eat right, live light.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>

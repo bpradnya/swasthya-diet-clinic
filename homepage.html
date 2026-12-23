@@ -1,300 +1,383 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swasthya|Home</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swasthya Diet Clinic | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header class="navbar">
-        <a href="homepage.html" class="nav-logo">
-        <img src="images/logo.png" alt="Gayatri's Diet Clinic">
-        </a>
-        <ul class="nav-links">
-            <li><a href="homepage.html">Home</a></li>
-            <li><a href="dietplans.html">Diet</a></li>
-            <li><a href="yoga.html">Yoga</a></li>
-            <li><a href="contactus.html" class="btn-primary">
-            <span>Book an appointment</span>
-            <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a></li>
-        </ul>
-  </header>   
+  <!-- Unified Sticky Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="homepage.html" class="nav-logo">
+        <img src="images/logo.png" alt="Gayatri's Diet Clinic Logo">
+        <div class="nav-logo-text">
+          <strong>Swasthya</strong>
+          <span>Diet Clinic</span>
+        </div>
+      </a>
 
-<main>
-<section class="hero">
-    <div class="hero-content-wrapper">
-      <div class="hero-content">
-        <h1>Swasthya Health Fitness</h1>
-        <p>
-          Personalized nutrition and holistic yoga care by Dietician Gayatri. 
-          Eat healthy, stay active, and build sustainable habits for a happier life.
-        </p>
-        <div class="hero-buttons">
-          <a href="contactus.html" class="btn-primary">
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="homepage.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="dietplans.html">Diet</a></li>
+        <li><a href="yoga.html">Yoga</a></li>
+        <li>
+          <a href="contactus.html" class="btn-pill nav-cta">
             <span>Book an appointment</span>
             <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
           </a>
-          <a href="dietplans.html" class="btn-secondary">
-            <span>Explore diet plans</span>
-            <i class="fa-solid fa-chevron-right"></i>
-          </a>
-        </div>
-      </div>
+        </li>
+      </ul>
     </div>
+  </header>
 
-    <!-- Bottom Infinite Rolling Ticker -->
-    <div class="ticker-bar">
-      <div class="ticker-track">
-        <!-- Set 1 -->
-        <div class="ticker-group">
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Personalized diet plans</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Online &amp; clinic consultations</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Therapeutic yoga sessions</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Weight &amp; lifestyle management</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Accepting new clients</span>
-        </div>
-        <!-- Set 2 (Exact duplicate for seamless infinite loop) -->
-        <div class="ticker-group" aria-hidden="true">
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Personalized diet plans</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Online &amp; clinic consultations</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Therapeutic yoga sessions</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Weight &amp; lifestyle management</span>
-          <span class="ticker-item"><i class="fa-solid fa-plus"></i> Accepting new clients</span>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content-wrapper">
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-eyebrow hero-animate">
+              <i class="fa-solid fa-leaf"></i> Personalized Nutrition &amp; Yoga
+            </span>
+            <h1 class="hero-animate hero-animate-delay-1">Swasthya Health Fitness</h1>
+            <p class="hero-animate hero-animate-delay-2">
+              Personalized nutrition and holistic yoga care by Dietician Gayatri.
+              Eat healthy, stay active, and build sustainable habits for a happier life.
+            </p>
+            <div class="hero-buttons hero-animate hero-animate-delay-3">
+              <a href="contactus.html" class="btn-primary">
+                <span>Book an appointment</span>
+                <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </a>
+              <a href="dietplans.html" class="btn-secondary">
+                <span>Explore diet plans</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section class="dietician-section">
-  <div class="dietician-img">
-    <img src="images/dietcian-img.png" alt="Dietician Gayatri">
-  </div>
-
-  <div class="dietician-info">
-    <span class="section-tag">ABOUT ME</span>
-    <h2>Hi, I'm Gayatri!</h2>
-    <h3 class="script-subtitle">Your Nutrition Partner</h3>
-    
-    <p class="dietician-bio">
-      I'm a certified dietician and wellness coach passionate about helping you build a healthy relationship with food and your body. My approach is realistic, flexible, and focused on long-term results.
-    </p>
-
-    <div class="exp-grid-boxes">
-      <!-- Item 1 -->
-      <div class="exp-item">
-        <div class="exp-top">
-          <i class="fa-solid fa-briefcase-medical"></i>
-          <strong>7+</strong>
+      <!-- Bottom Infinite Rolling Ticker -->
+      <div class="ticker-bar">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Personalized diet plans</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Online &amp; clinic consultations</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Therapeutic yoga sessions</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Weight &amp; lifestyle management</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Accepting new clients</span>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Personalized diet plans</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Online &amp; clinic consultations</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Therapeutic yoga sessions</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Weight &amp; lifestyle management</span>
+            <span class="ticker-item"><i class="fa-solid fa-plus"></i> Accepting new clients</span>
+          </div>
         </div>
-        <p>Years of<br>Experience</p>
       </div>
+    </section>
 
-      <!-- Item 2 -->
-      <div class="exp-item">
-        <div class="exp-top">
-          <i class="fa-regular fa-heart"></i>
-          <strong>1000+</strong>
+    <!-- About Dietician Gayatri -->
+    <section class="dietician-section reveal">
+      <div class="container">
+        <div class="dietician-layout">
+          <div class="dietician-img">
+            <img src="images/person-logo.png" alt="Dietician Gayatri">
+          </div>
+
+          <div class="dietician-info">
+            <span class="section-tag">About Me</span>
+            <h2>Hi, I'm Gayatri!</h2>
+            <h3 class="script-subtitle">Your Nutrition Partner</h3>
+
+            <p class="dietician-bio">
+              I'm a certified dietician and wellness coach passionate about helping you build a healthy relationship with food and your body. My approach is realistic, flexible, and focused on long-term results.
+            </p>
+
+            <div class="exp-grid-boxes">
+              <div class="exp-item">
+                <div class="exp-top">
+                  <i class="fa-solid fa-briefcase-medical"></i>
+                  <strong>7+</strong>
+                </div>
+                <p>Years of<br>Experience</p>
+              </div>
+
+              <div class="exp-item">
+                <div class="exp-top">
+                  <i class="fa-regular fa-heart"></i>
+                  <strong>1000+</strong>
+                </div>
+                <p>Happy<br>Clients</p>
+              </div>
+
+              <div class="exp-item">
+                <div class="exp-top">
+                  <span class="script-badge">Personalized</span>
+                </div>
+                <p>Plans for Lasting<br>Results</p>
+              </div>
+
+              <div class="exp-item">
+                <div class="exp-top">
+                  <i class="fa-solid fa-seedling"></i>
+                </div>
+                <p>Evidence-Based<br>Approach</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <p>Happy<br>Clients</p>
       </div>
+    </section>
 
-      <!-- Item 3 -->
-      <div class="exp-item">
-        <div class="exp-top">
-          <span class="script-badge">Personalized</span>
-        </div>
-        <p>Plans for Lasting<br>Results</p>
-      </div>
-
-      <!-- Item 4 -->
-      <div class="exp-item">
-        <div class="exp-top">
-          <i class="fa-solid fa-seedling"></i>
-        </div>
-        <p>Evidence Based<br>Approach</p>
-      </div>
-    </div>
-  </div>
-</section>
-
+    <!-- How We Can Help You (Upgraded Interactive 3-Step Cards) -->
     <section class="how-section">
-
-        <h2>How we can help you</h2>
-
-        <p class="section-description">
-            Your journey towards better health, one step at a time.
-        </p>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Process</span>
+          <h2>How we can help you</h2>
+          <p>Your journey towards better health, guided one sustainable step at a time.</p>
+        </div>
 
         <div class="steps-container">
-
-            <div class="step-card">
-                <h3>01</h3>
-                <h4>Initial Consultation</h4>
-                <p>
-                    We understand your lifestyle, food habits,
-                    health goals and nutritional requirements.
-                </p>
+          <div class="step-card is-active reveal reveal-delay-1" tabindex="0">
+            <div class="step-card-top">
+              <span class="step-icon"><i class="fa-solid fa-comments"></i></span>
+              <span class="step-badge">STEP 01</span>
             </div>
-
-            <div class="step-card">
-                <h3>02</h3>
-                <h4>Personalized Diet Plan</h4>
-                <p>
-                    A suitable nutrition plan is designed
-                    according to your individual needs.
-                </p>
+            <h3>Initial Consultation</h3>
+            <p>
+              We understand your lifestyle, daily food habits, medical history, health goals, and nutritional requirements in detail.
+            </p>
+            <div class="step-meta">
+              <i class="fa-regular fa-clock"></i>
+              <span>In-person or online review</span>
             </div>
+          </div>
 
-            <div class="step-card">
-                <h3>03</h3>
-                <h4>Regular Follow-ups</h4>
-                <p>
-                    Progress is reviewed and dietary
-                    recommendations are adjusted when needed.
-                </p>
+          <div class="step-card reveal reveal-delay-2" tabindex="0">
+            <div class="step-card-top">
+              <span class="step-icon"><i class="fa-solid fa-utensils"></i></span>
+              <span class="step-badge">STEP 02</span>
             </div>
+            <h3>Personalized Diet Plan</h3>
+            <p>
+              A practical, home-cooked nutrition plan is carefully designed around your taste preferences, schedule, and body's needs.
+            </p>
+            <div class="step-meta">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Custom weekly meal guidance</span>
+            </div>
+          </div>
 
-        </div>
-
-    </section>
-
-    <section class="sessions">
-      <h1>
-        Sessions conducted
-      </h1>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas placeat doloremque accusantium maxime eos sequi! Rem libero odio facilis veritatis assumenda. Officiis architecto inventore voluptatum, sapiente dolores delectus laudantium ea!
-      </p>
-      <div class="sessions-grids">
-        <div class="sessions-grid1">
-          <img src="images/sessions1.png">
-        </div>
-        <div class="sessions-grid1">
-          <img src="images/sessions1.png">
-        </div>
-        <div class="sessions-grid1">
-          <img src="images/sessions1.png">
-        </div>
-        <div class="sessions-grid1">
-          <img src="images/sessions1.png">
+          <div class="step-card reveal reveal-delay-3" tabindex="0">
+            <div class="step-card-top">
+              <span class="step-icon"><i class="fa-solid fa-chart-line"></i></span>
+              <span class="step-badge">STEP 03</span>
+            </div>
+            <h3>Regular Follow-ups</h3>
+            <p>
+              Your progress is tracked closely and dietary recommendations are adjusted whenever needed for steady, lasting results.
+            </p>
+            <div class="step-meta">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <span>Ongoing motivation &amp; support</span>
+            </div>
+          </div>
         </div>
       </div>
-
     </section>
 
-    <section class="reviews">
-        <h2>
-            Real People, Real Results.
-        </h2>
-        <!-- Elfsight Google Reviews | Untitled Google Reviews -->
-        <script src="https://elfsightcdn.com/platform.js" async></script>
-        <div class="elfsight-app-e7393e05-ee49-4587-9904-1ee6accb9f4a" data-elfsight-app-lazy>
+    <!-- Sessions Conducted Showcase -->
+    <section class="sessions">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Workshops &amp; Care</span>
+          <h2>Sessions conducted</h2>
+          <p>
+            Guided group workshops, therapeutic yoga batches, and practical nutrition sessions designed to help our community build healthier routines every day.
+          </p>
         </div>
-    </section>
-        <!-- Include Font Awesome for the icons (or swap for your own SVGs) -->
-    
-    <!-- footer section:  -->
-    <footer class="site-footer">
-    <div class="footer-container">
-            
-        <!-- Section 1: Brand, Tagline & Pill CTA Button -->
-        <div class="footer-top">
-        <div class="footer-brand">
-            <div class="brand-logo">
-            <span>Swasthya Health Fitness</span>
+
+        <div class="sessions-grids">
+          <article class="session-card reveal reveal-delay-1">
+            <div class="session-media">
+              <img src="images/sessions1.png" alt="Therapeutic yoga workshop session">
+              <div class="session-overlay">
+                <span class="session-pill">Yoga &amp; Mobility</span>
+              </div>
             </div>
-            <p class="brand-tagline">
+            <div class="session-caption">
+              <h3>Guided Group Yoga</h3>
+              <p>Morning and evening batches focusing on posture, breathwork, and core strength.</p>
+            </div>
+          </article>
+
+          <article class="session-card reveal reveal-delay-2">
+            <div class="session-media">
+              <img src="images/sessions1.png" alt="Weight management wellness session">
+              <div class="session-overlay">
+                <span class="session-pill">Weight Wellness</span>
+              </div>
+            </div>
+            <div class="session-caption">
+              <h3>Weight Management</h3>
+              <p>Balanced routines combining mindful eating habits with active movement.</p>
+            </div>
+          </article>
+
+          <article class="session-card reveal reveal-delay-3">
+            <div class="session-media">
+              <img src="images/sessions1.png" alt="Nutrition awareness seminar">
+              <div class="session-overlay">
+                <span class="session-pill">Nutrition Talk</span>
+              </div>
+            </div>
+            <div class="session-caption">
+              <h3>Nutrition Awareness</h3>
+              <p>Interactive Q&amp;A sessions covering smart meal planning and portion control.</p>
+            </div>
+          </article>
+
+          <article class="session-card reveal reveal-delay-4">
+            <div class="session-media">
+              <img src="images/sessions1.png" alt="Holistic lifestyle coaching session">
+              <div class="session-overlay">
+                <span class="session-pill">Lifestyle Care</span>
+              </div>
+            </div>
+            <div class="session-caption">
+              <h3>Holistic Coaching</h3>
+              <p>Supportive sessions for stress relief, flexibility, and long-term vitality.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real People, Real Results (Reviews) -->
+    <section class="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Client Stories</span>
+          <h2>Real People, Real Results.</h2>
+          <p>See what our clients say about their journey with Swasthya Diet Clinic.</p>
+        </div>
+
+        <div class="reviews-widget-wrap reveal">
+          <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+          <script src="https://elfsightcdn.com/platform.js" async></script>
+          <div class="elfsight-app-e7393e05-ee49-4587-9904-1ee6accb9f4a" data-elfsight-app-lazy></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-logo">Swasthya Health Fitness</div>
+          <p class="brand-tagline">
             Personalized nutrition and wellness care.<br>
             Accepting new clients for in-person and online consultations.
-            </p>
+          </p>
         </div>
 
         <a href="contactus.html" class="cta-btn">
-            <span>Book an appointment</span>
-            <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          <span>Book an appointment</span>
+          <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
         </a>
-            </div>
+      </div>
 
-            <hr class="footer-divider">
+      <hr class="footer-divider">
 
-            <!-- Section 2: Contact, Care, and Hours Columns -->
-            <div class="footer-columns">
-            
-            <!-- Column 1: Contact -->
-            <div class="footer-col">
-                <h4>CONTACT US</h4>
-                <ul class="contact-list">
-                <li>
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>412 Linden Avenue, New York, NY 10027</span>
-                </li>
-                <li>
-                    <i class="fa-solid fa-phone"></i>
-                    <a href="tel:5554128800">(555) 412-8800</a>
-                </li>
-                <li>
-                    <i class="fa-regular fa-envelope"></i>
-                    <a href="mailto:frontdesk@clinic.com">frontdesk@clinic.com</a>
-                </li>
-                <li>
-                    <i class="fa-brands fa-instagram"></i>
-                    <a href="https://instagram.com" target="_blank">@yourclinic_id</a>
-                </li>
-                </ul>
-            </div>
-
-            <!-- Column 2: Care -->
-            <div class="footer-col">
-                <h4>CARE</h4>
-                <ul class="links-list">
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Same-day visits</a></li>
-                <li><a href="#">Video visits</a></li>
-                <li><a href="#">Diet plans</a></li>
-                <li><a href="#">Consultations</a></li>
-                </ul>
-            </div>
-
-            <!-- Column 3: Hours -->
-            <!-- Column 3: Hours -->
-<div class="footer-col">
-  <h4>HOURS</h4>
-  <table class="hours-table">
-    <thead>
-      <tr>
-        <th>Day</th>
-        <th>Timings</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Mon, Wed, Fri</td>
-        <td>8 am–5 pm</td>
-      </tr>
-      <tr>
-        <td>Tue, Thu</td>
-        <td>8 am–7 pm</td>
-      </tr>
-      <tr>
-        <td>Saturday</td>
-        <td>9 am–1 pm</td>
-      </tr>
-      <tr>
-        <td>Video visits</td>
-        <td>7 am–9 pm daily</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-            </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Gayatri's Diet Clinic, Ravet, Pimpri-Chinchwad, Pune</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+917038780145">+91 70387 80145</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-envelope"></i>
+              <a href="mailto:clinic@example.com">clinic@example.com</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-instagram"></i>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@swasthyadietclinic</a>
+            </li>
+          </ul>
         </div>
-        </footer>
 
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul class="links-list">
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="dietplans.html">Diet Plans</a></li>
+            <li><a href="yoga.html">Yoga Sessions</a></li>
+            <li><a href="contactus.html">Book Consultation</a></li>
+            <li><a href="contactus.html#location">Visit Clinic</a></li>
+          </ul>
+        </div>
 
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <table class="hours-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Timings</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mon – Sat</td>
+                <td>10:00 am – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Yoga (Morning)</td>
+                <td>9:00 am – 10:00 am</td>
+              </tr>
+              <tr>
+                <td>Yoga (Evening)</td>
+                <td>6:00 pm – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Online Consults</td>
+                <td>By appointment</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Swasthya Diet Clinic — Dietician Gayatri. All rights reserved.</span>
+        <span>Eat right, live light.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>

@@ -1,289 +1,348 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swasthya|Diet Plans</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swasthya Diet Clinic | Diet Plans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="navbar">
-        <a href="homepage.html" class="nav-logo">
-        <img src="images/logo.png" alt="Gayatri's Diet Clinic">
-        </a>
-        <ul class="nav-links">
-            <li><a href="homepage.html">Home</a></li>
-            <li><a href="dietplans.html">Diet</a></li>
-            <li><a href="yoga.html">Yoga</a></li>
-            <li><a href="contactus.html" class="btn-primary">
+
+  <!-- Unified Sticky Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="homepage.html" class="nav-logo">
+        <img src="images/logo.png" alt="Gayatri's Diet Clinic Logo">
+        <div class="nav-logo-text">
+          <strong>Swasthya</strong>
+          <span>Diet Clinic</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="dietplans.html" class="active" aria-current="page">Diet</a></li>
+        <li><a href="yoga.html">Yoga</a></li>
+        <li>
+          <a href="contactus.html" class="btn-pill nav-cta">
             <span>Book an appointment</span>
             <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a></li>
-        </ul>
+          </a>
+        </li>
+      </ul>
+    </div>
   </header>
 
-  <section class="dietplans-hero-section">
-    <h1>
-      Diet plans we offer
-    </h1>
-  </section>
-
-  <!-- SECTION 1: 10 Diet Charts (5x2 Grid) -->
-<section class="diet-charts-section">
-  <div class="container">
-    <div class="section-header">
-      <h2>Diet Charts</h2>
-      <p>Targeted nutrition charts designed around specific health goals and conditions.</p>
-    </div>
-
-    <div class="charts-grid">
-      <div class="chart-card">
-        <span class="chart-num">01</span>
-        <h3>Diet Chart 1</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">02</span>
-        <h3>Diet Chart 2</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">03</span>
-        <h3>Diet Chart 3</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">04</span>
-        <h3>Diet Chart 4</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">05</span>
-        <h3>Diet Chart 5</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">06</span>
-        <h3>Diet Chart 6</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">07</span>
-        <h3>Diet Chart 7</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">08</span>
-        <h3>Diet Chart 8</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">09</span>
-        <h3>Diet Chart 9</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-
-      <div class="chart-card">
-        <span class="chart-num">10</span>
-        <h3>Diet Chart 10</h3>
-        <p>Short one- or two-line summary about what this chart covers.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 2: 5 Diet Plans (Vertical Numbered List) -->
-<section class="diet-plans-section">
-  <div class="container">
-    <div class="section-header">
-      <h2>Diet Plans</h2>
-      <p>Structured, personalized nutrition programs built for lasting results.</p>
-    </div>
-
-    <div class="plans-list">
-      <div class="plan-row">
-        <span class="plan-num">01</span>
-        <img src="images/plan1.png" alt="Plan 1" class="plan-img">
-        <div class="plan-content">
-          <h3>Plan 1 Title</h3>
-          <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
-<button type="button" class="read-more">Read More ↓</button>
-
-    <div class="plan-details">
-      <p><strong>Duration:</strong> 4 Weeks</p>
-      <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
-    </div>
+  <main>
+    <!-- Hero Section -->
+    <section class="page-hero dietplans-hero-section">
+      <div class="container">
+        <div class="page-hero-inner">
+          <span class="hero-eyebrow hero-animate">
+            <i class="fa-solid fa-apple-whole"></i> Tailored Nutrition
+          </span>
+          <h1 class="hero-animate hero-animate-delay-1">Diet plans we offer</h1>
+          <p class="hero-animate hero-animate-delay-2">
+            Practical, sustainable nutrition charts and structured plans designed by Dietician Gayatri to match your lifestyle and health goals.
+          </p>
+          <div class="hero-actions hero-animate hero-animate-delay-3">
+            <a href="#diet-plans" class="btn-primary">
+              <span>View diet plans</span>
+              <span class="icon-circle"><i class="fa-solid fa-arrow-down"></i></span>
+            </a>
+            <a href="contactus.html" class="btn-secondary">
+              <span>Book consultation</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </a>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="plan-row">
-        <span class="plan-num">02</span>
-        <img src="images/plan2.png" alt="Plan 2" class="plan-img">
-        <div class="plan-content">
-          <h3>Plan 2 Title</h3>
-          <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
-          <button type="button" class="read-more">Read More ↓</button>
+    <!-- SECTION 1: 10 Diet Charts (5x2 Grid) — White Background Band -->
+    <section class="diet-charts-section" id="diet-charts">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Targeted Charts</span>
+          <h2>Diet Charts</h2>
+          <p>Targeted nutrition charts designed around specific health goals and conditions.</p>
+        </div>
 
-    <div class="plan-details">
-      <p><strong>Duration:</strong> 4 Weeks</p>
-      <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
-    </div>
+        <div class="charts-grid">
+          <div class="chart-card reveal reveal-delay-1">
+            <span class="chart-num">01</span>
+            <h3>Diet Chart 1</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-2">
+            <span class="chart-num">02</span>
+            <h3>Diet Chart 2</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-3">
+            <span class="chart-num">03</span>
+            <h3>Diet Chart 3</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-4">
+            <span class="chart-num">04</span>
+            <h3>Diet Chart 4</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-1">
+            <span class="chart-num">05</span>
+            <h3>Diet Chart 5</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-2">
+            <span class="chart-num">06</span>
+            <h3>Diet Chart 6</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-3">
+            <span class="chart-num">07</span>
+            <h3>Diet Chart 7</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-4">
+            <span class="chart-num">08</span>
+            <h3>Diet Chart 8</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-1">
+            <span class="chart-num">09</span>
+            <h3>Diet Chart 9</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
+
+          <div class="chart-card reveal reveal-delay-2">
+            <span class="chart-num">10</span>
+            <h3>Diet Chart 10</h3>
+            <p>Short one- or two-line summary about what this chart covers.</p>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="plan-row">
-        <span class="plan-num">03</span>
-        <img src="images/plan3.png" alt="Plan 3" class="plan-img">
-        <div class="plan-content">
-          <h3>Plan 3 Title</h3>
-          <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
-          <button type="button" class="read-more">Read More ↓</button>
+    <!-- SECTION 2: 5 Diet Plans (Vertical Numbered List) — Soft Ice-Blue Band -->
+    <section class="diet-plans-section" id="diet-plans">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Programs</span>
+          <h2>Diet Plans</h2>
+          <p>Structured, personalized nutrition programs built for lasting results.</p>
+        </div>
 
-    <div class="plan-details">
-      <p><strong>Duration:</strong> 4 Weeks</p>
-      <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
-    </div>
+        <div class="plans-list">
+          <div class="plan-row reveal">
+            <span class="plan-num">01</span>
+            <img src="images/bg-hero.jpg" alt="Fresh vegetables for Plan 1" class="plan-img">
+            <div class="plan-content">
+              <h3>Plan 1 Title</h3>
+              <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
+              <button type="button" class="read-more">Read More ↓</button>
+
+              <div class="plan-details">
+                <p><strong>Duration:</strong> 4 Weeks</p>
+                <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
+                <a href="contactus.html" class="plan-cta-link">Book this plan <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-row reveal">
+            <span class="plan-num">02</span>
+            <img src="images/hero-image.png" alt="Balanced nutrition bowl for Plan 2" class="plan-img">
+            <div class="plan-content">
+              <h3>Plan 2 Title</h3>
+              <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
+              <button type="button" class="read-more">Read More ↓</button>
+
+              <div class="plan-details">
+                <p><strong>Duration:</strong> 4 Weeks</p>
+                <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
+                <a href="contactus.html" class="plan-cta-link">Book this plan <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-row reveal">
+            <span class="plan-num">03</span>
+            <img src="images/sessions1.png" alt="Active wellness session for Plan 3" class="plan-img">
+            <div class="plan-content">
+              <h3>Plan 3 Title</h3>
+              <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
+              <button type="button" class="read-more">Read More ↓</button>
+
+              <div class="plan-details">
+                <p><strong>Duration:</strong> 4 Weeks</p>
+                <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
+                <a href="contactus.html" class="plan-cta-link">Book this plan <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-row reveal">
+            <span class="plan-num">04</span>
+            <img src="images/yoga-hero-bg.jpg" alt="Mindful lifestyle for Plan 4" class="plan-img">
+            <div class="plan-content">
+              <h3>Plan 4 Title</h3>
+              <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
+              <button type="button" class="read-more">Read More ↓</button>
+
+              <div class="plan-details">
+                <p><strong>Duration:</strong> 4 Weeks</p>
+                <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
+                <a href="contactus.html" class="plan-cta-link">Book this plan <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="plan-row reveal">
+            <span class="plan-num">05</span>
+            <img src="images/bg-hero.jpg" alt="Healthy whole foods for Plan 5" class="plan-img">
+            <div class="plan-content">
+              <h3>Plan 5 Title</h3>
+              <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
+              <button type="button" class="read-more">Read More ↓</button>
+
+              <div class="plan-details">
+                <p><strong>Duration:</strong> 4 Weeks</p>
+                <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
+                <a href="contactus.html" class="plan-cta-link">Book this plan <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="plan-row">
-        <span class="plan-num">04</span>
-        <img src="images/plan4.png" alt="Plan 4" class="plan-img">
-        <div class="plan-content">
-          <h3>Plan 4 Title</h3>
-          <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
-          <button type="button" class="read-more">Read More ↓</button>
-
-    <div class="plan-details">
-      <p><strong>Duration:</strong> 4 Weeks</p>
-      <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
-    </div>
+    <!-- Gentle CTA Band — Light Blue Tint -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-band-box reveal">
+          <div class="cta-band-copy">
+            <h2>Not sure which plan fits you best?</h2>
+            <p>Book a one-on-one consultation with Dietician Gayatri to receive a tailored nutrition recommendation.</p>
+          </div>
+          <a href="contactus.html" class="btn-pill btn-teal">
+            <span>Book an appointment</span>
+            <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
         </div>
       </div>
+    </section>
+  </main>
 
-      <div class="plan-row">
-        <span class="plan-num">05</span>
-        <img src="images/plan5.png" alt="Plan 5" class="plan-img">
-        <div class="plan-content">
-          <h3>Plan 5 Title</h3>
-          <p>Brief info in one or two lines explaining who this plan is for and what it helps achieve.</p>
-          <button type="button" class="read-more">Read More ↓</button>
-
-    <div class="plan-details">
-      <p><strong>Duration:</strong> 4 Weeks</p>
-      <p><strong>What's included:</strong> Custom weekly meal plans, grocery list, and bi-weekly follow-up calls with Dietician Gayatri.</p>
-    </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
+  <!-- Unified Footer -->
   <footer class="site-footer">
     <div class="footer-container">
-            
-        <!-- Section 1: Brand, Tagline & Pill CTA Button -->
-        <div class="footer-top">
+      <div class="footer-top">
         <div class="footer-brand">
-            <div class="brand-logo">
-            <span>Swasthya Health Fitness</span>
-            </div>
-            <p class="brand-tagline">
+          <div class="brand-logo">Swasthya Health Fitness</div>
+          <p class="brand-tagline">
             Personalized nutrition and wellness care.<br>
             Accepting new clients for in-person and online consultations.
-            </p>
+          </p>
         </div>
 
         <a href="contactus.html" class="cta-btn">
-            <span>Book an appointment</span>
-            <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          <span>Book an appointment</span>
+          <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
         </a>
-            </div>
+      </div>
 
-            <hr class="footer-divider">
+      <hr class="footer-divider">
 
-            <!-- Section 2: Contact, Care, and Hours Columns -->
-            <div class="footer-columns">
-            
-            <!-- Column 1: Contact -->
-            <div class="footer-col">
-                <h4>CONTACT</h4>
-                <ul class="contact-list">
-                <li>
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>412 Linden Avenue, New York, NY 10027</span>
-                </li>
-                <li>
-                    <i class="fa-solid fa-phone"></i>
-                    <a href="tel:5554128800">(555) 412-8800</a>
-                </li>
-                <li>
-                    <i class="fa-regular fa-envelope"></i>
-                    <a href="mailto:frontdesk@clinic.com">frontdesk@clinic.com</a>
-                </li>
-                <li>
-                    <i class="fa-brands fa-instagram"></i>
-                    <a href="https://instagram.com" target="_blank">@yourclinic_id</a>
-                </li>
-                </ul>
-            </div>
-
-            <!-- Column 2: Care -->
-            <div class="footer-col">
-                <h4>CARE</h4>
-                <ul class="links-list">
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Same-day visits</a></li>
-                <li><a href="#">Video visits</a></li>
-                <li><a href="#">Diet plans</a></li>
-                <li><a href="#">Consultations</a></li>
-                </ul>
-            </div>
-
-            <!-- Column 3: Hours -->
-            <!-- Column 3: Hours -->
-<div class="footer-col">
-  <h4>HOURS</h4>
-  <table class="hours-table">
-    <thead>
-      <tr>
-        <th>Day</th>
-        <th>Timings</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Mon, Wed, Fri</td>
-        <td>8 am–5 pm</td>
-      </tr>
-      <tr>
-        <td>Tue, Thu</td>
-        <td>8 am–7 pm</td>
-      </tr>
-      <tr>
-        <td>Saturday</td>
-        <td>9 am–1 pm</td>
-      </tr>
-      <tr>
-        <td>Video visits</td>
-        <td>7 am–9 pm daily</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-            </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Gayatri's Diet Clinic, Ravet, Pimpri-Chinchwad, Pune</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+917038780145">+91 70387 80145</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-envelope"></i>
+              <a href="mailto:clinic@example.com">clinic@example.com</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-instagram"></i>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@swasthyadietclinic</a>
+            </li>
+          </ul>
         </div>
-        </footer>
+
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul class="links-list">
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="dietplans.html">Diet Plans</a></li>
+            <li><a href="yoga.html">Yoga Sessions</a></li>
+            <li><a href="contactus.html">Book Consultation</a></li>
+            <li><a href="contactus.html#location">Visit Clinic</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <table class="hours-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Timings</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mon – Sat</td>
+                <td>10:00 am – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Yoga (Morning)</td>
+                <td>9:00 am – 10:00 am</td>
+              </tr>
+              <tr>
+                <td>Yoga (Evening)</td>
+                <td>6:00 pm – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Online Consults</td>
+                <td>By appointment</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Swasthya Diet Clinic — Dietician Gayatri. All rights reserved.</span>
+        <span>Eat right, live light.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
   <script src="js/dietplans.js"></script>
 </body>
 </html>

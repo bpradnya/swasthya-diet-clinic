@@ -1,267 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swasthys|Contact Us</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swasthya Diet Clinic | Book an Appointment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="navbar">
-        <a href="homepage.html" class="nav-logo">
-        <img src="images/logo.png" alt="Gayatri's Diet Clinic">
-        </a>
-        <ul class="nav-links">
-            <li><a href="homepage.html">Home</a></li>
-            <li><a href="dietplans.html">Diet</a></li>
-            <li><a href="yoga.html">Yoga</a></li>
-            <li><a href="contactus.html" class="btn-primary">
+
+  <!-- Unified Sticky Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="homepage.html" class="nav-logo">
+        <img src="images/logo.png" alt="Gayatri's Diet Clinic Logo">
+        <div class="nav-logo-text">
+          <strong>Swasthya</strong>
+          <span>Diet Clinic</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="dietplans.html">Diet</a></li>
+        <li><a href="yoga.html">Yoga</a></li>
+        <li>
+          <a href="contactus.html" class="btn-pill nav-cta active" aria-current="page">
             <span>Book an appointment</span>
             <span class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a></li>
-        </ul>
+          </a>
+        </li>
+      </ul>
+    </div>
   </header>
 
-  <section class="contactus-hero">
-    <h1>
-      Book Your Appointment
-    </h1>
-  </section>
-
-  <section class="appointment-section">
-    <form class="appointment-form" action="#" method="post">
-      <p class="form-subtitle">Tell us when and how suits you best.</p>
-
-      <!-- Patient Status -->
-      <div class="form-group">
-        <label class="group-label">Are you new to Swasthya Diet Clinic?</label>
-        <div class="radio-row two-col">
-          <label class="radio-card">
-            <input type="radio" name="patient_type" value="new" checked>
-            <span>New patient</span>
-          </label>
-          <label class="radio-card">
-            <input type="radio" name="patient_type" value="existing">
-            <span>Existing patient</span>
-          </label>
+  <main>
+    <!-- Hero Section -->
+    <section class="page-hero contactus-hero">
+      <div class="container">
+        <div class="page-hero-inner">
+          <span class="hero-eyebrow hero-animate">
+            <i class="fa-regular fa-calendar-check"></i> In-Person &amp; Phone Consults
+          </span>
+          <h1 class="hero-animate hero-animate-delay-1">Book Your Appointment</h1>
+          <p class="hero-animate hero-animate-delay-2">
+            Start your personalized wellness journey with Dietician Gayatri. Share your preferred day and visit type, and our clinic will confirm your slot promptly.
+          </p>
+          <div class="hero-actions hero-animate hero-animate-delay-3">
+            <a href="#booking-form" class="btn-primary">
+              <span>Request a slot</span>
+              <span class="icon-circle"><i class="fa-solid fa-arrow-down"></i></span>
+            </a>
+            <a href="#location" class="btn-secondary">
+              <span>Clinic directions</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </a>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Visit Type & Preferred Day -->
-      <div class="two-col">
-        <div class="form-group">
-          <label class="group-label" for="visit-type">Visit type</label>
-          <select id="visit-type" name="visit_type" class="form-control">
-            <option value="in-person">In-person visit</option>
-            <option value="phone">Phone call</option>
-          </select>
-        </div>
+    <!-- Appointment Form Section (Soft Ice-Blue Band) -->
+    <section class="appointment-section" id="booking-form">
+      <div class="container">
+        <div class="appointment-wrapper">
+          <div class="appointment-card reveal">
+            <form class="appointment-form" action="#" method="post">
+              <div class="form-heading">
+                <h2>Schedule a Consultation</h2>
+                <p class="form-subtitle">Tell us when and how suits you best.</p>
+              </div>
 
-        <div class="form-group">
-          <label class="group-label" for="preferred-day">Preferred day</label>
-          <select id="preferred-day" name="preferred_day" class="form-control">
-            <option value="any-weekday">Any weekday</option>
-            <option value="monday">Monday</option>
-            <option value="tuesday">Tuesday</option>
-            <option value="wednesday">Wednesday</option>
-            <option value="thursday">Thursday</option>
-            <option value="friday">Friday</option>
-            <option value="saturday">Saturday</option>
-            <option value="saturday">Sunday</option>
-          </select>
+              <!-- Patient Status -->
+              <div class="form-group">
+                <span class="group-label">Are you new to Swasthya Diet Clinic?</span>
+                <div class="radio-row two-col">
+                  <label class="radio-card">
+                    <input type="radio" name="patient_type" value="new" checked>
+                    <span>New patient</span>
+                  </label>
+                  <label class="radio-card">
+                    <input type="radio" name="patient_type" value="existing">
+                    <span>Existing patient</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Visit Type & Preferred Day -->
+              <div class="two-col">
+                <div class="form-group">
+                  <label class="group-label" for="visit-type">Visit type</label>
+                  <select id="visit-type" name="visit_type" class="form-control">
+                    <option value="in-person">In-person visit</option>
+                    <option value="phone">Phone call</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="group-label" for="preferred-day">Preferred day</label>
+                  <select id="preferred-day" name="preferred_day" class="form-control">
+                    <option value="any-weekday">Any weekday</option>
+                    <option value="monday">Monday</option>
+                    <option value="tuesday">Tuesday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="thursday">Thursday</option>
+                    <option value="friday">Friday</option>
+                    <option value="saturday">Saturday</option>
+                    <option value="sunday">Sunday</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Time of Day -->
+              <div class="form-group">
+                <span class="group-label">Time of day</span>
+                <div class="radio-row three-col">
+                  <label class="radio-card">
+                    <input type="radio" name="time_of_day" value="morning" checked>
+                    <span>Morning</span>
+                  </label>
+                  <label class="radio-card">
+                    <input type="radio" name="time_of_day" value="afternoon">
+                    <span>Afternoon</span>
+                  </label>
+                  <label class="radio-card">
+                    <input type="radio" name="time_of_day" value="evening">
+                    <span>Evening</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Full Name & Phone -->
+              <div class="two-col">
+                <div class="form-group">
+                  <label class="group-label" for="full-name">Full name</label>
+                  <input type="text" id="full-name" name="full_name" class="form-control" placeholder="First and last name" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="group-label" for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 00000 00000" required>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label class="group-label" for="email">Email</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+              </div>
+
+              <!-- Checkbox -->
+              <label class="checkbox-row">
+                <input type="checkbox" name="text_updates" checked>
+                <span>Text me about this appointment</span>
+              </label>
+
+              <!-- Inline Confirmation Feedback -->
+              <div class="form-confirmation" role="status" aria-live="polite">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <strong>Appointment request received</strong>
+                  <p class="confirmation-summary">Thank you! Our clinic will reach out shortly to confirm your slot.</p>
+                </div>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="submit-btn">
+                <span>Request appointment</span>
+                <span class="submit-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </button>
+            </form>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Time of Day -->
-      <div class="form-group">
-        <label class="group-label">Time of day</label>
-        <div class="radio-row three-col">
-          <label class="radio-card">
-            <input type="radio" name="time_of_day" value="morning">
-            <span>Morning</span>
-          </label>
-          <label class="radio-card">
-            <input type="radio" name="time_of_day" value="afternoon">
-            <span>Afternoon</span>
-          </label>
-          <label class="radio-card">
-            <input type="radio" name="time_of_day" value="evening">
-            <span>Evening</span>
-          </label>
+    <!-- Location & Embedded Map Section (Light Blue Tint Band with Gap Before Footer) -->
+    <section class="location-section" id="location">
+      <div class="container">
+        <div class="location-card reveal">
+          <div class="location-header">
+            <h2>Visit Swasthya Diet Clinic</h2>
+            <p>Stop by for an in-person consultation or reach out for directions.</p>
+          </div>
+
+          <div class="location-details">
+            <div class="detail-item">
+              <span class="detail-label"><i class="fa-solid fa-location-dot"></i> Address</span>
+              <p>Gayatri's Diet Clinic, Ravet, Pimpri-Chinchwad, Pune</p>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label"><i class="fa-regular fa-clock"></i> Clinic Hours</span>
+              <p>Mon – Sat: 10:00 AM – 7:00 PM</p>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label"><i class="fa-solid fa-phone"></i> Phone &amp; Email</span>
+              <p>
+                <a href="tel:+917038780145">+91 70387 80145</a><br>
+                <a href="mailto:clinic@example.com">clinic@example.com</a>
+              </p>
+            </div>
+          </div>
+
+          <a href="https://maps.app.goo.gl/kHCgFepitxvmgEh67" target="_blank" rel="noopener noreferrer" class="directions-btn">
+            <span>Get directions</span>
+            <span class="directions-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+        </div>
+
+        <div class="map-wrapper reveal">
+          <iframe
+            title="Swasthya Diet Clinic Location Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.2305063111526!2d73.74071697415557!3d18.65364946509756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c341ed49d149%3A0xb838c4c3882deed4!2sGayatri's%20Diet%20Clinic!5e0!3m2!1sen!2sin!4v1798032505014!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
         </div>
       </div>
+    </section>
+  </main>
 
-      <!-- Full Name & Phone -->
-      <div class="two-col">
-        <div class="form-group">
-          <label class="group-label" for="full-name">Full name</label>
-          <input type="text" id="full-name" name="full_name" class="form-control" placeholder="First and last name" required>
-        </div>
-
-        <div class="form-group">
-          <label class="group-label" for="phone">Phone</label>
-          <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 00000 00000" required>
-        </div>
-      </div>
-
-      <!-- Email -->
-      <div class="form-group">
-        <label class="group-label" for="email">Email</label>
-        <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
-      </div>
-
-      <!-- Checkbox -->
-      <label class="checkbox-row">
-        <input type="checkbox" name="text_updates" checked>
-        <span>Text me about this appointment</span>
-      </label>
-
-      <!-- Submit Button -->
-      <button type="submit" class="submit-btn">
-        <span>Request appointment</span>
-        <span class="submit-icon">↗</span>
-      </button>
-    </form>
-  </section>
-
-  <section class="location-section">
-    <!-- Floating Info Card -->
-    <div class="location-card">
-      <div class="location-header">
-        <h2>Visit Swasthya Diet Clinic</h2>
-        <p>Stop by for an in-person consultation or reach out for directions.</p>
-      </div>
-
-      <div class="location-details">
-        <div class="detail-item">
-          <span class="detail-label">Address</span>
-          <p>Gayatri's Diet Clinic, Ravet, Pimpri-Chinchwad, Pune</p>
-        </div>
-
-        <div class="detail-item">
-          <span class="detail-label">Clinic Hours</span>
-          <p>Mon – Sat: 10:00 AM – 7:00 PM</p>
-        </div>
-
-        <div class="detail-item">
-          <span class="detail-label">Phone & Email</span>
-          <p>+91 70387 80145<br>clinic@example.com</p>
-        </div>
-      </div>
-
-      <a href="https://maps.app.goo.gl/kHCgFepitxvmgEh67" target="_blank" class="directions-btn">
-        <span>Get directions</span>
-        <span class="directions-icon">↗</span>
-      </a>
-    </div>
-
-    <!-- Full-width Map -->
-    <div class="map-wrapper">
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.2305063111526!2d73.74071697415557!3d18.65364946509756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c341ed49d149%3A0xb838c4c3882deed4!2sGayatri's%20Diet%20Clinic!5e0!3m2!1sen!2sin!4v1798032505014!5m2!1sen!2sin"
-        allowfullscreen=""
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
-  </section>
-
+  <!-- Unified Footer -->
   <footer class="site-footer">
     <div class="footer-container">
-            
-        <!-- Section 1: Brand, Tagline & Pill CTA Button -->
-        <div class="footer-top">
+      <div class="footer-top">
         <div class="footer-brand">
-            <div class="brand-logo">
-            <span>Swasthya Health Fitness</span>
-            </div>
-            <p class="brand-tagline">
+          <div class="brand-logo">Swasthya Health Fitness</div>
+          <p class="brand-tagline">
             Personalized nutrition and wellness care.<br>
             Accepting new clients for in-person and online consultations.
-            </p>
+          </p>
         </div>
 
         <a href="contactus.html" class="cta-btn">
-            <span>Book an appointment</span>
-            <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          <span>Book an appointment</span>
+          <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
         </a>
-            </div>
+      </div>
 
-            <hr class="footer-divider">
+      <hr class="footer-divider">
 
-            <!-- Section 2: Contact, Care, and Hours Columns -->
-            <div class="footer-columns">
-            
-            <!-- Column 1: Contact -->
-            <div class="footer-col">
-                <h4>CONTACT</h4>
-                <ul class="contact-list">
-                <li>
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>412 Linden Avenue, New York, NY 10027</span>
-                </li>
-                <li>
-                    <i class="fa-solid fa-phone"></i>
-                    <a href="tel:5554128800">(555) 412-8800</a>
-                </li>
-                <li>
-                    <i class="fa-regular fa-envelope"></i>
-                    <a href="mailto:frontdesk@clinic.com">frontdesk@clinic.com</a>
-                </li>
-                <li>
-                    <i class="fa-brands fa-instagram"></i>
-                    <a href="https://instagram.com" target="_blank">@yourclinic_id</a>
-                </li>
-                </ul>
-            </div>
-
-            <!-- Column 2: Care -->
-            <div class="footer-col">
-                <h4>CARE</h4>
-                <ul class="links-list">
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Same-day visits</a></li>
-                <li><a href="#">Video visits</a></li>
-                <li><a href="#">Diet plans</a></li>
-                <li><a href="#">Consultations</a></li>
-                </ul>
-            </div>
-
-            <!-- Column 3: Hours -->
-            <!-- Column 3: Hours -->
-<div class="footer-col">
-  <h4>HOURS</h4>
-  <table class="hours-table">
-    <thead>
-      <tr>
-        <th>Day</th>
-        <th>Timings</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Mon, Wed, Fri</td>
-        <td>8 am–5 pm</td>
-      </tr>
-      <tr>
-        <td>Tue, Thu</td>
-        <td>8 am–7 pm</td>
-      </tr>
-      <tr>
-        <td>Saturday</td>
-        <td>9 am–1 pm</td>
-      </tr>
-      <tr>
-        <td>Video visits</td>
-        <td>7 am–9 pm daily</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-            </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Gayatri's Diet Clinic, Ravet, Pimpri-Chinchwad, Pune</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+917038780145">+91 70387 80145</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-envelope"></i>
+              <a href="mailto:clinic@example.com">clinic@example.com</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-instagram"></i>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@swasthyadietclinic</a>
+            </li>
+          </ul>
         </div>
-        </footer>
+
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul class="links-list">
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="dietplans.html">Diet Plans</a></li>
+            <li><a href="yoga.html">Yoga Sessions</a></li>
+            <li><a href="contactus.html">Book Consultation</a></li>
+            <li><a href="contactus.html#location">Visit Clinic</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <table class="hours-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Timings</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mon – Sat</td>
+                <td>10:00 am – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Yoga (Morning)</td>
+                <td>9:00 am – 10:00 am</td>
+              </tr>
+              <tr>
+                <td>Yoga (Evening)</td>
+                <td>6:00 pm – 7:00 pm</td>
+              </tr>
+              <tr>
+                <td>Online Consults</td>
+                <td>By appointment</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Swasthya Diet Clinic — Dietician Gayatri. All rights reserved.</span>
+        <span>Eat right, live light.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
